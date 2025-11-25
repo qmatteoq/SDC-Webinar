@@ -1,0 +1,7 @@
+@PolicyAgent_HostAddress = http://localhost:5291
+
+GET {{PolicyAgent_HostAddress}}/agent/chat?prompt=What are the company policies?
+Accept: application/json
+
+###
+
